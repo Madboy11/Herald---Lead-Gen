@@ -1,0 +1,13 @@
+{
+  "name": "herald",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "devDependencies": {
+    "@types/node": "^26.2.0",
+    "@types/prompts": "^2.4.9",
+    "tsx": "^4.23.12",
+    "typescript": "^7.0.2"
+  }
+}

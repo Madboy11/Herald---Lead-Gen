@@ -1,0 +1,10 @@
+node_modules/
+dist/
+build/
+.env
+.env.*
+config.json
+.herald/
+*.log
+.DS_Store
+coverage/

@@ -1,0 +1,9 @@
+{
+
+  "llmApiKey": "DUMMY_OPENROUTER_API_KEY",
+  "llmProvider": "openrouter",
+
+  "razorpayKeyId": "DUMMY_RAZORPAY_KEY_ID",
+  "razorpayKeySecret": "DUMMY_RAZORPAY_KEY_SECRET",
+  "serverPort": 4177
+}

@@ -1,0 +1,13 @@
+{
+  "name": "@herald/cli",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@herald/engine": "*",
+    "prompts": "^2.4.2",
+    "zod": "^3.23.8"
+  }
+}
